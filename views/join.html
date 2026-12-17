@@ -1,0 +1,12 @@
+<div class="surface pad">
+  <h1>Gå med i {{CLASS_NAME}}</h1>
+  <p class="muted">Organisation: <strong>{{ORG_NAME}}</strong></p>
+  <form method="POST" action="/proxy/join" class="stack">
+    <input type="hidden" name="token" value="{{TOKEN}}">
+    <label for="student_name">Ditt namn</label>
+    <input id="student_name" name="student_name" type="text" required placeholder="För- och efternamn">
+    <label for="password">Skapa lösenord</label>
+    <input id="password" name="password" type="password" required placeholder="Välj ett lösenord">
+    <div style="text-align:right"><button class="btn" type="submit">Gå med ✅</button></div>
+  </form>
+</div>

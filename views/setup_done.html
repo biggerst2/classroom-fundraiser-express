@@ -1,0 +1,31 @@
+<div class="surface pad">
+  <h1>Klart! 🎉</h1>
+  <p class="muted">Länkarna för <strong>{{ORG_NAME}}</strong> är skapade.</p>
+
+  <div class="stack" style="margin-top:10px">
+    <div>
+      <h2>Inbjudningslänk (elever)</h2>
+      <code class="link">{{INVITE_URL}}</code>
+      <div class="row" style="margin-top:8px">
+        <button class="btn" type="button" onclick="copyText('{{INVITE_URL}}')">Kopiera länk</button>
+        <a class="btn ghost" href="mailto:?subject=Insamling%20–%20inbjudan&body=Hej!%0A%0AAnslut till vår klass/lag via: {{INVITE_URL}}%0A%0A/Hälsningar" target="_blank">Dela via e-post</a>
+      </div>
+    </div>
+
+    <div>
+      <h2>Admin-länk (ledare)</h2>
+      <code class="link">{{ADMIN_URL}}</code>
+      <div class="row" style="margin-top:8px">
+        <button class="btn" type="button" onclick="copyText('{{ADMIN_URL}}')">Kopiera admin-länk</button>
+        <a class="btn ghost" href="{{ADMIN_URL}}">Öppna admin</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+  <p class="muted">
+    Vi har skickat ett e-postmeddelande med <strong>inloggning</strong> (e-post + lösenord) till ledaren.
+    Dela inbjudningslänken med elever/föräldrar. Du kan alltid öppna admin och följa försäljningen i realtid.
+  </p>
+</div>
+<script>confettiBurst();</script>

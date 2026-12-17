@@ -1,0 +1,25 @@
+<div class="hero surface">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+    <div>
+      <div class="stepper" aria-label="Stegindikator">
+        <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+      </div>
+      <h1>Starta insamling</h1>
+      <small>Steg 1 av 3 — Organisation/Skola</small>
+    </div>
+  </div>
+</div>
+
+<div class="surface pad">
+  <form method="POST" action="/proxy/setup/org" class="stack">
+    <input type="hidden" name="shop" value="{{SHOP}}" />
+    <div>
+      <label for="org_name">Organisation/Skola</label>
+      <input id="org_name" name="org_name" type="text" required placeholder="t.ex. Exempelskolan" />
+    </div>
+    <div class="row">
+      <div><a class="btn ghost" href="/">Avbryt</a></div>
+      <div style="flex:1;text-align:right"><button class="btn" type="submit">Nästa</button></div>
+    </div>
+  </form>
+</div>

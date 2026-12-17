@@ -1,0 +1,21 @@
+<div class="surface pad">
+  <h1>Registrera försäljning</h1>
+  <p>Elev: <strong>{{STUDENT_NAME}}</strong></p>
+  <form method="POST" action="/proxy/sales" class="stack">
+    <label for="buyer">Köpare</label>
+    <input id="buyer" name="buyer" type="text" required placeholder="Namn på köparen">
+    <label for="product">Produkt</label>
+    <select id="product" name="product" required>
+      <option value="" disabled selected>Välj produkt...</option>
+      {{PRODUCTS}}
+    </select>
+    <label for="quantity">Antal</label>
+    <input id="quantity" name="quantity" type="number" min="1" value="1" required>
+    <label for="size">Storlek</label>
+    <select id="size" name="size" required>
+      <option value="" disabled selected>Välj storlek...</option>
+      {{SIZES}}
+    </select>
+    <div style="text-align:right"><button class="btn" type="submit">Spara försäljning</button></div>
+  </form>
+</div>

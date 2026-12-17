@@ -1,0 +1,22 @@
+<div class="hero surface">
+  <div class="stepper"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></div>
+  <h1>Starta insamling</h1>
+  <small>Steg 3 av 3 — Ledarens e-post</small>
+</div>
+
+<div class="surface pad">
+  <p class="muted">Organisation: <strong>{{ORG_NAME}}</strong> · Klass/Lag: <strong>{{CLASS_NAME}}</strong></p>
+  <form method="POST" action="/proxy/organizations" class="stack">
+    <input type="hidden" name="shop" value="{{SHOP}}" />
+    <input type="hidden" name="org_name" value="{{ORG_NAME}}" />
+    <input type="hidden" name="class_name" value="{{CLASS_NAME}}" />
+    <div>
+      <label for="email">Ledarens e-post</label>
+      <input id="email" name="email" type="email" required placeholder="namn@example.com" />
+    </div>
+    <div class="row">
+      <div><a class="btn secondary" href="/proxy/setup/class?shop={{SHOP}}">Tillbaka</a></div>
+      <div style="flex:1;text-align:right"><button class="btn" type="submit">Skapa länkar</button></div>
+    </div>
+  </form>
+</div>
